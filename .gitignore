@@ -1,0 +1,74 @@
+# ---------------------------------------------------------------------------
+# CRISPR_MAAGAD .gitignore
+# The cluster ($CLUSTER_ROOT on /tamir2) is the home for data and weights.
+# Git carries CODE, DOCS, PROVENANCE and FIGURES only.
+# ---------------------------------------------------------------------------
+
+# --- bulk dataset / array formats (live on the cluster) --------------------
+*.arrow
+*.parquet
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# --- model weights ---------------------------------------------------------
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# --- sequence / archive formats -------------------------------------------
+*.fa
+*.fasta
+*.fna
+*.faa
+*.fsa
+*.fastq
+*.fq
+*.bam
+*.sam
+*.cram
+*.2bit
+*.gz
+*.bz2
+*.zip
+*.tar
+*.tgz
+*.xz
+*.clstr
+
+# --- HuggingFace dataset caches -------------------------------------------
+**/csv/default-*/
+**/dataset_dict.json
+**/state.json
+**/dataset_info.json
+
+# --- machine-generated caches ---------------------------------------------
+.hf_cache/
+.pip_cache/
+.conda_pkgs/
+.cache/
+.tmp/
+.jup/
+.fakehome/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# --- scratch / one-off dumps ----------------------------------------------
+temp_data/
+power_shaicohen1_listing_*.txt
+*.lock
+
+# --- Claude local settings + run ledger / day-start marker (churn) ---------
+.claude/settings.local.json
+CLAUDE_logs/.day_start_done
+CLAUDE_logs/.day_start/
+CLAUDE_logs/ACTIVE_RUNS.md
+CLAUDE_logs/ACTIVE_RUNS_closed.md
+CLAUDE_logs/STATUS*.txt
