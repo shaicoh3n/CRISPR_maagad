@@ -72,3 +72,20 @@ CLAUDE_logs/.day_start/
 CLAUDE_logs/ACTIVE_RUNS.md
 CLAUDE_logs/ACTIVE_RUNS_closed.md
 CLAUDE_logs/STATUS*.txt
+
+# --- Claude working apparatus: local + cluster only, never in the public repo ----
+# (Shai, 2026-12-01: "dont have the CLAUDE stuff in the github repo - keep it
+#  locally and in the cluster")
+CLAUDE.md
+.claude/
+CLAUDE_logs/
+MD_files/
+
+# Provenance notes: kept locally and on the cluster, not in the public repo
+# (Shai, 2026-12-01)
+*_CONTEXT.txt
+_CONTEXT.txt
+
+# Manuscript drafts, reviewer comments and figure sources: not for the public repo
+# (unpublished text + named reviewer files; flagged 2026-12-01)
+Paper versions/
